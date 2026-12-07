@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Buddy | Student Finance</title>
+</head>
+
+<body bgcolor="#F4F7F2">
+
+    <!-- HEADER -->
+    <table width="100%" bgcolor="#174C38" cellpadding="25">
+        <tr>
+            <td align="center">
+                <font color="white">
+                    <h1>✦ BUDGET BUDDY ✦</h1>
+                    <h3>Your Money, Your Future.</h3>
+                    <p>PERSONAL STUDENT BUDGET TRACKER</p>
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <!-- NAVIGATION -->
+    <table width="100%" bgcolor="#DCE9DF" cellpadding="15">
+        <tr align="center">
+            <td><a href="#home">HOME</a></td>
+            <td><a href="#dashboard">DASHBOARD</a></td>
+            <td><a href="#tracker">TRACKER</a></td>
+            <td><a href="#history">HISTORY</a></td>
+            <td><a href="#savings">SAVINGS</a></td>
+            <td><a href="#tips">TIPS</a></td>
+        </tr>
+    </table>
+
+    <br>
+
+    <center>
+        <table width="90%" cellpadding="15">
+            <tr>
+                <td>
+
+                    <!-- HOME -->
+                    <a id="home"></a>
+
+                    <h1>Welcome to Budget Buddy! ♧</h1>
+
+                    <p>
+                        Take control of your finances and make
+                        every peso count!
+                    </p>
+
+                    <p>
+                        Budget Buddy is a student-friendly
+                        budgeting webpage designed to help you
+                        understand your spending habits, monitor
+                        your allowance, and develop smart saving
+                        practices.
+                    </p>
+
+                    <hr>
+
+                    <!-- DASHBOARD -->
+                    <a id="dashboard"></a>
+
+                    <h2>✧ FINANCIAL OVERVIEW</h2>
+
+                    <p>Here's a sample of your monthly financial summary.</p>
+
+                    <table width="100%" border="1"
+                        cellpadding="18" cellspacing="0">
+
+                        <tr bgcolor="#174C38">
+                            <th><font color="white">TOTAL INCOME</font></th>
+                            <th><font color="white">TOTAL EXPENSES</font></th>
+                            <th><font color="white">BALANCE</font></th>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF" align="center">
+                            <td>
+                                <h2><font color="#26734D">₱5,000</font></h2>
+                                Allowance
+                            </td>
+
+                            <td>
+                                <h2><font color="#B45A4A">₱3,000</font></h2>
+                                Spending
+                            </td>
+
+                            <td>
+                                <h2><font color="#26734D">₱2,000</font></h2>
+                                Remaining
+                            </td>
+                        </tr>
+
+                    </table>
+
+                    <br>
+                    <hr>
+
+                    <!-- TRACKER -->
+                    <a id="tracker"></a>
+
+                    <h2>✧ PERSONAL BUDGET TRACKER</h2>
+
+                    <p>
+                        Record your financial activities using
+                        the form below.
+                    </p>
+
+                    <table width="100%" bgcolor="#E3EDE4"
+                        cellpadding="20">
+                        <tr>
+                            <td>
+
+                                <form>
+
+                                    <fieldset>
+                                        <legend>
+                                            <b>TRANSACTION DETAILS</b>
+                                        </legend>
+
+                                        <p>
+                                            <label for="description">
+                                                Description
+                                            </label>
+                                            <br>
+                                            <input type="text"
+                                                id="description"
+                                                size="40"
+                                                placeholder="What did you spend on?">
+                                        </p>
+
+                                        <p>
+                                            <label for="amount">
+                                                Amount (₱)
+                                            </label>
+                                            <br>
+                                            <input type="number"
+                                                id="amount"
+                                                placeholder="Enter amount">
+                                        </p>
+
+                                        <p>
+                                            <label for="type">
+                                                Transaction Type
+                                            </label>
+                                            <br>
+                                            <select id="type">
+                                                <option>Income</option>
+                                                <option>Expense</option>
+                                            </select>
+                                        </p>
+
+                                        <p>
+                                            <label for="category">
+                                                Category
+                                            </label>
+                                            <br>
+                                            <select id="category">
+                                                <option>Allowance</option>
+                                                <option>Food</option>
+                                                <option>Transportation</option>
+                                                <option>School Supplies</option>
+                                                <option>Personal Needs</option>
+                                                <option>Savings</option>
+                                                <option>Others</option>
+                                            </select>
+                                        </p>
+
+                                        <p>
+                                            <label for="date">
+                                                Date
+                                            </label>
+                                            <br>
+                                            <input type="date" id="date">
+                                        </p>
+
+                                        <p>
+                                            <input type="submit"
+                                                value="SUBMIT TRANSACTION">
+
+                                            <input type="reset"
+                                                value="CLEAR FORM">
+                                        </p>
+
+                                    </fieldset>
+
+                                </form>
+
+                            </td>
+                        </tr>
+                    </table>
+
+                    <p>
+                        <small>
+                            Note: This is a demonstration form.
+                            Transactions are not automatically saved.
+                        </small>
+                    </p>
+
+                    <hr>
+
+                    <!-- HISTORY -->
+                    <a id="history"></a>
+
+                    <h2>✧ TRANSACTION HISTORY</h2>
+
+                    <p>Example of recorded student expenses:</p>
+
+                    <table width="100%" border="1"
+                        cellpadding="12" cellspacing="0">
+
+                        <tr bgcolor="#174C38">
+                            <th><font color="white">DATE</font></th>
+                            <th><font color="white">DESCRIPTION</font></th>
+                            <th><font color="white">CATEGORY</font></th>
+                            <th><font color="white">TYPE</font></th>
+                            <th><font color="white">AMOUNT</font></th>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF">
+                            <td>Dec. 1</td>
+                            <td>Weekly Allowance</td>
+                            <td>Allowance</td>
+                            <td>Income</td>
+                            <td>₱1,000</td>
+                        </tr>
+
+                        <tr bgcolor="#EAF1EB">
+                            <td>Dec. 2</td>
+                            <td>Lunch</td>
+                            <td>Food</td>
+                            <td>Expense</td>
+                            <td>₱100</td>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF">
+                            <td>Dec. 3</td>
+                            <td>Transportation</td>
+                            <td>Fare</td>
+                            <td>Expense</td>
+                            <td>₱80</td>
+                        </tr>
+
+                        <tr bgcolor="#EAF1EB">
+                            <td>Dec. 4</td>
+                            <td>Notebook</td>
+                            <td>School Supplies</td>
+                            <td>Expense</td>
+                            <td>₱120</td>
+                        </tr>
+
+                    </table>
+
+                    <hr>
+
+                    <!-- SAVINGS -->
+                    <a id="savings"></a>
+
+                    <h2>✧ MY SAVINGS GOAL</h2>
+
+                    <table width="100%" bgcolor="#E3EDE4"
+                        cellpadding="20">
+
+                        <tr>
+                            <td align="center">
+
+                                <h3>MY FINANCIAL GOAL</h3>
+
+                                <h1>
+                                    <font color="#26734D">
+                                        ₱5,000.00
+                                    </font>
+                                </h1>
+
+                                <p>TARGET SAVINGS</p>
+
+                                <hr>
+
+                                <h3>Current Savings: ₱2,000</h3>
+
+                                <h3>Remaining: ₱3,000</h3>
+
+                                <p>
+                                    Keep saving! Every peso brings
+                                    you closer to your goal.
+                                </p>
+
+                            </td>
+                        </tr>
+
+                    </table>
+
+                    <br>
+
+                    <fieldset>
+                        <legend><b>CREATE YOUR SAVINGS GOAL</b></legend>
+
+                        <form>
+
+                            <p>
+                                <label for="goal">
+                                    Target Amount (₱)
+                                </label>
+                                <br>
+                                <input type="number" id="goal">
+                            </p>
+
+                            <p>
+                                <label for="current">
+                                    Current Savings (₱)
+                                </label>
+                                <br>
+                                <input type="number" id="current">
+                            </p>
+
+                            <input type="submit" value="SET MY GOAL">
+
+                        </form>
+                    </fieldset>
+
+                    <hr>
+
+                    <!-- TIPS -->
+                    <a id="tips"></a>
+
+                    <h2>✧ SMART SAVING TIPS</h2>
+
+                    <p>
+                        Small financial decisions today can
+                        create better opportunities tomorrow.
+                    </p>
+
+                    <table width="100%" cellpadding="15"
+                        cellspacing="5">
+
+                        <tr bgcolor="#E3EDE4">
+                            <td>
+                                <h3>01. PLAN YOUR BUDGET</h3>
+                                <p>
+                                    Allocate your allowance for
+                                    food, transportation, school
+                                    expenses, and savings.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF">
+                            <td>
+                                <h3>02. AVOID IMPULSE BUYING</h3>
+                                <p>
+                                    Think before purchasing
+                                    unnecessary items.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#E3EDE4">
+                            <td>
+                                <h3>03. SAVE REGULARLY</h3>
+                                <p>
+                                    Set aside a small amount
+                                    from your allowance.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF">
+                            <td>
+                                <h3>04. BRING YOUR OWN FOOD</h3>
+                                <p>
+                                    Preparing meals at home
+                                    can reduce daily expenses.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#E3EDE4">
+                            <td>
+                                <h3>05. TRACK YOUR SPENDING</h3>
+                                <p>
+                                    Monitor your purchases
+                                    and identify unnecessary expenses.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#FFFFFF">
+                            <td>
+                                <h3>06. SET FINANCIAL GOALS</h3>
+                                <p>
+                                    Give yourself a savings
+                                    target and work toward it.
+                                </p>
+                            </td>
+                        </tr>
+
+                    </table>
+
+                    <hr>
+
+                    <!-- ABOUT -->
+                    <h2>✧ ABOUT BUDGET BUDDY</h2>
+
+                    <p>
+                        Budget Buddy promotes financial literacy
+                        and responsible money management among
+                        students.
+                    </p>
+
+                    <blockquote>
+                        "Don't save what is left after spending,
+                        but spend what is left after saving."
+                    </blockquote>
+
+                    <p><b>Project Information</b></p>
+
+                    <ul>
+                        <li>Project: Budget Buddy</li>
+                        <li>Topic: Budget Tracker and Saving Tips for Students</li>
+                        <li>Subject: CC 111 – Introduction to Computing</li>
+                        <li>Student: Chloe Dema-ala</li>
+                        <li>Section: BSIT 1A</li>
+                    </ul>
+
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <!-- FOOTER -->
+    <table width="100%" bgcolor="#174C38" cellpadding="25">
+        <tr>
+            <td align="center">
+
+                <font color="white">
+
+                    <h2>✦ BUDGET BUDDY ✦</h2>
+
+                    <p>
+                        Spend Wisely. Save Consistently.
+                    </p>
+
+                    <p>
+                        Build Your Financial Future.
+                    </p>
+
+                    <a href="#home">
+                        <font color="#DCE9DF">BACK TO TOP ↑</font>
+                    </a>
+
+                    <hr>
+
+                    <small>
+                        © 2026 Budget Buddy | Student Finance Project
+                    </small>
+
+                </font>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
